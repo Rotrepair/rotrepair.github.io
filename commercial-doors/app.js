@@ -71,17 +71,7 @@
     iowa: {
       state: "Iowa",
       cities: ["Sioux City", "Sergeant Bluff"],
-      blurb: "Home base coverage for commercial pedestrian doors in Sioux City and Sergeant Bluff. Fast dispatch for storefronts, offices, clinics, restaurants, warehouses, and churches."
-    },
-    nebraska: {
-      state: "Nebraska",
-      cities: ["South Sioux City"],
-      blurb: "Commercial door, closer, panic bar, and hardware service for South Sioux City properties just across the river from Sioux City."
-    },
-    southDakota: {
-      state: "South Dakota",
-      cities: ["Dakota Dunes", "North Sioux City"],
-      blurb: "Tri-state commercial coverage for Dakota Dunes and North Sioux City offices, retail, clinics, and facility entries."
+      blurb: "Iowa-only coverage for commercial pedestrian doors, centered on Sioux City and Sergeant Bluff, IA. Fast dispatch for storefronts, offices, clinics, restaurants, warehouses, and churches."
     }
   };
 
