@@ -70,8 +70,8 @@
   var areas = {
     iowa: {
       state: "Iowa",
-      cities: ["Sioux City", "Sergeant Bluff"],
-      blurb: "Iowa-only coverage for commercial pedestrian doors, centered on Sioux City and Sergeant Bluff, IA. Fast dispatch for storefronts, offices, clinics, restaurants, warehouses, and churches."
+      cities: ["Sioux City", "Sergeant Bluff", "South Sioux City", "Dakota Dunes", "North Sioux City"],
+      blurb: "Siouxland coverage for commercial pedestrian doors: Sioux City and Sergeant Bluff, IA, 10 northwest Iowa counties, plus South Sioux City, NE, Dakota Dunes, SD and North Sioux City, SD. Fast dispatch for storefronts, offices, clinics, restaurants, warehouses, and churches."
     }
   };
 
